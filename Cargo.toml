@@ -1,0 +1,15 @@
+[package]
+name = "vergabe-suche"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Lokale Titelsuche in einem öffentlichen DÖE-Tagesexport"
+publish = false
+
+[dependencies]
+chrono = { version = "0.4.46", default-features = false, features = ["clock"] }
+chrono-tz = "0.10.4"
+csv = "1.4.0"
+reqwest = { version = "0.12.28", default-features = false, features = ["blocking", "rustls-tls"] }
+uuid = "1.30.0"
+zip = { version = "0.6.6", default-features = false, features = ["deflate"] }
