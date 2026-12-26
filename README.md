@@ -50,7 +50,7 @@ cargo run --locked --release -- 2026-12-22 Reinigung
 Der erste Parameter ist ein abgeschlossener Kalendertag im Format `JJJJ-MM-TT`. Der zweite ist dein Suchbegriff. Für mehrere Wörter setzt du Anführungszeichen.
 
 ```sh
-cargo run --locked --release -- 2026-12-22 "Reinigung der"
+cargo run --locked --release -- 2026-12-22 "Neubau einer"
 cargo run --locked --release -- 2026-12-22 Schule
 ```
 
